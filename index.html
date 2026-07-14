@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Kirami Berat Özcan - Takip</title>
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#0b0d12" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Kirami Berat Özcan</h1>
+    <div class="subtitle">Yatırım &amp; Görev Takip</div>
+  </header>
+
+  <main>
+    <section id="screen-yatirim" class="screen active">
+      <div class="refresh-row">
+        <span class="last-update" id="last-update">Yükleniyor...</span>
+        <button class="icon-btn" id="refresh-btn" onclick="refreshPrices()">⟳</button>
+      </div>
+      <div id="yatirim-list"></div>
+    </section>
+
+    <section id="screen-gorev" class="screen">
+      <div class="section-title">Görevler</div>
+      <div id="todo-list"></div>
+      <div class="add-bar" style="flex-wrap:wrap">
+        <input type="text" id="todo-text-input" placeholder="Yeni görev..." style="flex-basis:100%" />
+      </div>
+      <div class="add-bar">
+        <input type="datetime-local" id="todo-due-input" />
+        <button class="btn" onclick="addTodo()">Ekle</button>
+      </div>
+    </section>
+
+    <section id="screen-varlik" class="screen">
+      <div id="varlik-content"></div>
+    </section>
+  </main>
+
+  <nav class="tabbar">
+    <button id="tab-yatirim" class="active" onclick="showScreen('yatirim')">
+      <span class="icon">💰</span>Yatırımlar
+    </button>
+    <button id="tab-gorev" onclick="showScreen('gorev')">
+      <span class="icon">✅</span>Görevler
+    </button>
+    <button id="tab-varlik" onclick="showScreen('varlik')">
+      <span class="icon">📊</span>Varlığım
+    </button>
+  </nav>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "Kirami Berat Özcan - Takip",
+  "short_name": "KB Takip",
+  "description": "Kişisel varlık, yatırım ve görev takip uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
